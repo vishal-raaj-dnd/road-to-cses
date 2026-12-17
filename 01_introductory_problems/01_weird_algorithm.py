@@ -15,13 +15,19 @@ input = sys.stdin.readline
 
 def solve() -> None:
     n=int(input())
-    while n!=1:
-        if n%2==0:
-            n=n//2
-            print(n,end=" ")
+    temp=n
+    if n!=1:
+        print(n,end=" ")
+    while temp!=1:
+        if temp%2==0:
+            temp=temp//2
+            print(temp,end=" ")
         else:
-            n=n*3 +1
-            print(n,end=" ")
+            temp=temp*3 +1
+            print(temp,end=" ")
+    if n==1:
+        print(1)
+    
 
     
 
