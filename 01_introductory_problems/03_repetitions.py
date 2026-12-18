@@ -16,15 +16,13 @@ input = sys.stdin.readline
 def solve() -> None:
     l=list(input())
     max_count=0
-    for left in range(len(l)):
-        char=l[left]
-        count=1
-        right=left+1
-        while right<len(l):
-            if l[right]==char:
-                count+=1
-            right+=1
-        max_count=max(count,max_count)
+    count=0
+    for i in range(1,len(l)):
+        if l[i]==l[i-1]:
+            count+=1
+        else:
+            max_count=max(max_count,count)
+            count=0
     print(max_count)
     
 
