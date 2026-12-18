@@ -14,19 +14,18 @@ input = sys.stdin.readline
 
 
 def solve() -> None:
-    l=list(input())
-    max_count=1
-    count=1
-    for i in range(0,len(l)-1):
-        current_character = l[i]
-        next_character = l[i+1]
-        if current_character==next_character:
-            count+=1
-        else:
-            max_count=max(count,max_count)
-            count=1
+    n = int(input())
+    l = list(map(int, input().split()))
 
-    print(max_count)
+    count = 0
+
+    for i in range(n-1):
+        if l[i] > l[i+1]:
+            count += l[i] - l[i+1]
+            l[i+1] = l[i]
+
+    print(count)
+
     
 
 if __name__ == "__main__":
