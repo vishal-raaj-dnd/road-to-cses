@@ -17,10 +17,9 @@ def solve() -> None:
     n=int(input())
     count = 0
     mod=5
-    while n:
-        n//=mod
+    while n//mod>0:
+        count+=(n//mod)
         mod*=5
-        count+=n
     print(count)
 
 
