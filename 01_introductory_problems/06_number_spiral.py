@@ -14,19 +14,20 @@ input = sys.stdin.readline
 
 
 def solve() -> None:
-    n=int(input())
+    n = int(input())
     for i in range(n):
-        x,y=map(int, input().split())
-        if y>=x:
-            if y%2==0:
-                print(2*y + x + 1)
+        x, y = map(int, input().split())
+
+        if y >= x:
+            if y % 2 == 0:
+                print((y - 1)**2 + x)
             else:
-                print(y**2 + -(x-1))
+                print(y**2 - (x - 1))
         else:
-            if x%2==0:
-                print(3*x+y+1)
+            if x % 2 == 0:
+                print(x**2 - (y - 1))
             else:
-                print(x**2 -(y-1))
+                print((x - 1)**2 + y)
 
 
     
