@@ -16,8 +16,10 @@ input = sys.stdin.readline
 def solve() -> None:
     n=int(input())
     count = 0
+    mod=5
     while n:
-        n//=5
+        n//=mod
+        mod*=5
         count+=1
     print(count)
 
