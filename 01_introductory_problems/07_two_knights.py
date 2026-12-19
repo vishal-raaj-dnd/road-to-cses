@@ -16,7 +16,7 @@ input = sys.stdin.readline
 def solve() -> None:
     n = int(input())
     for i in range(1,n+1):
-        total=i**2 * (i**2-1)
+        total=(i**2 * (i**2-1))//2
         attack=4*(i-1)*(i-2)
         print(total-attack)
 
