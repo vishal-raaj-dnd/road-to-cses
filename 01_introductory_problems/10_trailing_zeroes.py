@@ -20,7 +20,7 @@ def solve() -> None:
     while n:
         n//=mod
         mod*=5
-        count+=1
+        count+=n
     print(count)
 
 
